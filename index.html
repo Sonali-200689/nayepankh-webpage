@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NayePankh Foundation</title>
+    <link rel="icon"  type="image/avif" href="assets/images/logo.avif">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="#">
+<img src=" assets/images/logo.avif" alt="NayePankh Foundation Logo" class="nav-logo" height="80">
+                </a>
+        </div>
+            
+            <ul class="nav-links" id="nav-links">
+                <li><a href="">About Us</a></li>
+                <li><a href="">Impact</a></li>
+                <li><a href="">Gallery</a></li>
+                <li><a href="">Testimonials</a></li>
+                <li><a href="">Volunteer</a></li>
+            </ul>
+
+            <!-- Hamburger menu for mobile -->
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero hidden-element">
+        <div class="hero-content">
+            <h1 style="color: white">Welcome to Nayepankh Foundation</h1>
+            <p style="color: #f3f4f6">Empowering lives and building a brighter future together.</p>
+            <button class="donate-btn">Donate Now</button>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section">
+        <h2 class="section-title hidden-element">Our Journey in Pictures</h2>
+        <div class="gallery-grid">
+            <!-- Add your image sources here -->
+            <div class="gallery-item hidden-element"><img src="assets/images/food-distribution.jpeg" alt="Gallery Image 1"></div>
+            <div class="gallery-item hidden-element"><img src="assets/images/social-interaction.jpg" alt="Gallery Image 2"></div>
+            <div class="gallery-item hidden-element"><img src="assets/images/volunteer.jpg" alt="Gallery Image 3"></div>
+        </div>
+    </section>
+
+    <!-- Testimonial Section -->
+    <section class="testimonial-section">
+        <h2 class="section-title hidden-element">Voices of Change</h2>
+        <div class="testimonial-card hidden-element">
+            <span class="quote-mark">"</span>
+            <p>NayePankh Foundation has completely changed the way our community approaches education. The volunteers are incredible.</p>
+            <h4>- Foundation Volunteer</h4>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+
+<div id="donate-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2 style="color: #1f2937; margin-bottom: 10px;">Make a Donation</h2>
+            <p style="color: #6b7280; margin-bottom: 20px;">Your contribution helps us empower more lives.</p>
+            
+            <form id="donate-form">
+                <label for="amount">Donation Amount (₹):</label>
+                <input type="number" id="amount" placeholder="e.g. 500" required>
+
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" placeholder="Your Name" required>
+
+                <button type="submit" class="submit-donate-btn">Confirm Donation</button>
+            </form>
+        </div>
+    </div>
+    
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h2 style="color: #2563eb;">NayePankh</h2>
+                <p>Empowering communities through education and support.</p>
+            </div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Our Impact</a></li>
+                    <li><a href="#">Volunteer</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h3>Contact Us</h3>
+                <p>Email: info@nayepankh.org</p>
+                <p>Phone: +91 123 456 7890</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 NayePankh Foundation. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
